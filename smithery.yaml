@@ -1,0 +1,12 @@
+# Smithery marketplace configuration for Quorum Seal Group Read-Only MCP
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties: {}
+    additionalProperties: false
+  commandFunction: |-
+    () => ({
+      command: 'node',
+      args: ['bin/qsg-verify-mcp.mjs']
+    })

@@ -1,0 +1,40 @@
+{
+  "name": "@quorumsealgroup/mcp-verify",
+  "version": "1.0.0",
+  "description": "Read-only Model Context Protocol (MCP) stdio bridge and marketplace manifest for Quorum Seal Group (QSG) catalog lookup, SHA-256 release verification, FAR 2.101 GPC eligibility, and offline security architecture guidance.",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://mcp.qsgcyber.com/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/quorumsealgroup/qsg-verify-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/quorumsealgroup/qsg-verify-mcp/issues"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "cybersecurity",
+    "air-gap",
+    "post-quantum",
+    "sha256",
+    "verification",
+    "procurement",
+    "far-2-101",
+    "quorum-seal-group"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "bin": {
+    "qsg-verify-mcp": "./bin/qsg-verify-mcp.mjs"
+  },
+  "files": [
+    "bin/qsg-verify-mcp.mjs",
+    "server.json",
+    "smithery.yaml",
+    "README.md",
+    "LICENSE"
+  ]
+}
