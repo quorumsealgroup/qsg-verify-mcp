@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.quorumsealgroup/qsg-verify-mcp",
   "title": "Quorum Seal Group — Read-Only Verification & Procurement MCP",
-  "description": "Read-only verification and procurement MCP: SHA-256 release digests, COTS SKUs, and GPC eligibility.",
-  "version": "1.0.0",
+  "description": "Read-only verification and procurement MCP v2: offline-verifiable SHA-256 release attestations, deterministic compliance-fit evaluation, COTS SKUs, and FAR 2.101 GPC eligibility.",
+  "version": "2.0.0",
   "websiteUrl": "https://mcp.qsgcyber.com/",
   "repository": {
     "url": "https://github.com/quorumsealgroup/qsg-verify-mcp",
