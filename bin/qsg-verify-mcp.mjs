@@ -6,7 +6,7 @@
 import readline from "node:readline";
 
 const DEFAULT_ENDPOINT = "https://mcp.qsgcyber.com/mcp";
-const VERSION = "1.0.0";
+const VERSION = "2.2.1";
 
 const args = process.argv.slice(2);
 if (args.includes("--help") || args.includes("-h")) {
