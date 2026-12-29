@@ -3,7 +3,7 @@
   "name": "io.github.quorumsealgroup/qsg-verify-mcp",
   "title": "Quorum Seal Group \u2014 Read-Only Verification & Procurement MCP",
   "description": "Read-only QSG MCP: offline-verifiable SHA-256 release attestations and compliance-fit checks.",
-  "version": "2.0.0",
+  "version": "2.1.2",
   "websiteUrl": "https://mcp.qsgcyber.com/",
   "repository": {
     "url": "https://github.com/quorumsealgroup/qsg-verify-mcp",
