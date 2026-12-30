@@ -1,21 +1,15 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.quorumsealgroup/qsg-verify-mcp",
+  "description": "Check files against published releases. Free basic check at QSG Weigh Station. No account needed.",
   "title": "Quorum Seal Group — Verification & Procurement MCP",
-  "description": "Check files against published releases, browse the QSG catalog, and create or check payment quotes.",
-  "version": "2.3.2",
-  "websiteUrl": "https://mcp.qsgcyber.com/",
   "repository": {
     "url": "https://github.com/quorumsealgroup/qsg-verify-mcp",
     "source": "github",
     "id": "1515472155"
   },
-  "remotes": [
-    {
-      "type": "streamable-http",
-      "url": "https://mcp.qsgcyber.com/mcp"
-    }
-  ],
+  "version": "2.3.3",
+  "websiteUrl": "https://mcp.qsgcyber.com/",
   "icons": [
     {
       "src": "https://quorumsealgroup.com/assets/apple-touch-icon.png",
@@ -25,16 +19,28 @@
       ]
     }
   ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.qsgcyber.com/mcp"
+    }
+  ],
   "_meta": {
     "io.modelcontextprotocol.registry/publisher-provided": {
-      "publisher": "Quorum Seal Group",
-      "tagline": "Signed offline. Proven on-chain.",
+      "authentication": "none",
       "categories": [
         "security",
         "software-supply-chain",
         "developer-tools",
         "procurement"
       ],
+      "documentationUrl": "https://quorumsealgroup.com/for-agents/",
+      "llmsTxtUrl": "https://quorumsealgroup.com/llms.txt",
+      "openApiUrl": "https://quorumsealgroup.com/openapi.json",
+      "privacyPolicyUrl": "https://quorumsealgroup.com/privacy/",
+      "publisher": "Quorum Seal Group",
+      "supportContact": "hello@quorumsealgroup.com",
+      "tagline": "Signed releases with verifiable records",
       "tags": [
         "mcp",
         "verification",
@@ -43,13 +49,7 @@
         "provenance",
         "supply-chain-security"
       ],
-      "authentication": "none",
-      "documentationUrl": "https://quorumsealgroup.com/for-agents/",
-      "privacyPolicyUrl": "https://quorumsealgroup.com/privacy/",
-      "termsUrl": "https://quorumsealgroup.com/terms/",
-      "supportContact": "hello@quorumsealgroup.com",
-      "openApiUrl": "https://quorumsealgroup.com/openapi.json",
-      "llmsTxtUrl": "https://quorumsealgroup.com/llms.txt"
+      "termsUrl": "https://quorumsealgroup.com/terms/"
     }
   }
 }
