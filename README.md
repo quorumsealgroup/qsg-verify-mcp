@@ -87,7 +87,7 @@ XRPL boundary: QSG's installed products never call any network. The hosted Weigh
 - **No remote execution:** No user code execution, no authentication secrets, and zero telemetry.
 - **Zero Proprietary IP Exposure:** Commercial COTS binaries and internal detection mechanics are never exposed through this server. Paid software is distributed through self-serve Stripe or Direct XRP checkout at [quorumsealgroup.com/pricing/](https://quorumsealgroup.com/pricing/).
 - **Highest Standards Policy:** QSG commercial releases use hybrid post-quantum signing (Ed25519 + NIST FIPS 204 ML-DSA-65), dual SHA-256 + SHA-512 hashing, fail-closed verification, and zero cloud telemetry.
-- **Vulnerability Disclosure:** See [/.well-known/security.txt](https://mcp.qsgcyber.com/.well-known/security.txt) (`security@quorumsealgroup.com`).
+- **Vulnerability Disclosure:** Email hello@quorumsealgroup.com (or security@quorumsealgroup.com). See the [QSG Vulnerability Disclosure Policy](https://quorumsealgroup.com/security/vulnerability-disclosure/), [SECURITY.md](SECURITY.md), and [security.txt](https://mcp.qsgcyber.com/.well-known/security.txt).
 
 ---
 
