@@ -2,7 +2,7 @@
 
 **Signed offline. Proven on-chain.**
 
-Stateless, zero-authentication **Model Context Protocol (MCP)** server and thin Node.js stdio bridge for **Quorum Seal Group (QSG)**, a cybersecurity and air-gap custody COTS vendor. Current version: **2.3.1**.
+Stateless, zero-authentication **Model Context Protocol (MCP)** server and thin Node.js stdio bridge for **Quorum Seal Group (QSG)**, a cybersecurity and air-gap custody COTS vendor. Current version: **2.3.2**.
 
 - **Hosted Remote MCP Endpoint (Streamable HTTP):** `https://mcp.qsgcyber.com/mcp`
 - **MCP Discovery Manifest:** `https://mcp.qsgcyber.com/.well-known/mcp.json`
@@ -53,7 +53,7 @@ The bridge forwards MCP messages to the hosted endpoint above.
 
 ## Tools (12)
 
-Version 2.3.1 has 12 tools: 10 read-only verification and information tools, plus 2 checkout helpers. No tool charges or completes a purchase; two checkout tools create a payment quote or check a payment a person already made. No tool can move funds, sign transactions, or access customer systems.
+Version 2.3.2 has 12 tools: 10 read-only verification and information tools, plus 2 checkout helpers. No tool charges or completes a purchase; two checkout tools create a payment quote or check a payment a person already made. No tool can move funds, sign transactions, or access customer systems.
 
 ### Read-only tools (10)
 
@@ -90,6 +90,27 @@ XRPL boundary: QSG's installed products never call any network. The hosted Weigh
 - **Vulnerability Disclosure:** See [/.well-known/security.txt](https://mcp.qsgcyber.com/.well-known/security.txt) (`security@quorumsealgroup.com`).
 
 ---
+
+## Tool titles and request limits
+
+| Tool | Title |
+| --- | --- |
+| `qsg_list_catalog` | Browse the QSG product catalog |
+| `qsg_get_sku` | Get product details |
+| `qsg_verify_release_digest` | Check a QSG release file hash |
+| `qsg_check_federal_eligibility` | Check federal micro-purchase eligibility |
+| `qsg_recommend_architecture` | Recommend QSG security products |
+| `qsg_get_trust_endpoints` | Get QSG verification links and signing keys |
+| `qsg_get_release_attestation` | Get QSG release verification details |
+| `qsg_evaluate_compliance_fit` | Evaluate products for buying and compliance needs |
+| `qsg_get_xrpl_anchors` | Get public timestamp records |
+| `qsg_verify_artifact` | Verify a software file |
+| `qsg_create_xrp_quote` | Create a 15-minute payment quote |
+| `qsg_verify_xrp_settlement` | Check an existing payment |
+
+Send one JSON-RPC 2.0 object per POST to /mcp, with Content-Type: application/json. The maximum request size is 16384 bytes. Batch requests are not supported.
+
+The agent cards at https://mcp.qsgcyber.com/.well-known/agent-card.json and https://quorumsealgroup.com/.well-known/agent-card.json point to the MCP endpoint. Use an MCP client.
 
 ## License
 

@@ -1,4 +1,4 @@
-# Smithery marketplace configuration for Quorum Seal Group Read-Only MCP
+# Smithery marketplace configuration for Quorum Seal Group Verification & Procurement MCP
 startCommand:
   type: stdio
   configSchema:

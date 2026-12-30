@@ -1,6 +1,6 @@
 {
   "name": "@quorumsealgroup/mcp-verify",
-  "version": "2.3.0",
+  "version": "2.3.2",
   "description": "Model Context Protocol (MCP) stdio bridge and marketplace manifest for Quorum Seal Group (QSG): 10 read-only catalog, SHA-256 release verification, FAR 2.101 micro-purchase eligibility, and online Weigh Station verify tools, plus 2 XRP quote/settlement check tools.",
   "type": "module",
   "license": "MIT",
