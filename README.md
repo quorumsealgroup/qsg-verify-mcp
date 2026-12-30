@@ -1,5 +1,7 @@
 # Quorum Seal Group: Verification & Procurement MCP (`qsg-verify-mcp`)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-quorumsealgroup-qsg-verify-mcp-376ef65d/badge.svg)](https://www.tensorblock.co/mcp/servers/github-quorumsealgroup-qsg-verify-mcp-376ef65d)
+
 **Signed offline. Proven on-chain.**
 
 Stateless, zero-authentication **Model Context Protocol (MCP)** server and thin Node.js stdio bridge for **Quorum Seal Group (QSG)**, a cybersecurity and air-gap custody COTS vendor. Current version: **2.3.2**.
