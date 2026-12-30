@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.quorumsealgroup/qsg-verify-mcp",
   "title": "Quorum Seal Group — Verification & Procurement MCP",
-  "description": "QSG MCP 2.3.0: 10 read-only verify/catalog tools + 2 XRP quote/settlement check tools.",
-  "version": "2.3.0",
+  "description": "QSG MCP 2.3.1: 10 read-only verify/catalog tools + 2 XRP quote/settlement check tools.",
+  "version": "2.3.1",
   "websiteUrl": "https://mcp.qsgcyber.com/",
   "repository": {
     "url": "https://github.com/quorumsealgroup/qsg-verify-mcp",
