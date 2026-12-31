@@ -1,5 +1,63 @@
 # Quorum Seal Group: Verification & Procurement MCP (`qsg-verify-mcp`)
 
+qsg-verify-mcp is a Model Context Protocol (MCP) server that lets AI agents browse the Quorum Seal Group (QSG) product catalog, check files and releases against published records, and prepare purchase quotes.
+
+## Use it from an MCP client
+
+Both options connect to the same online server and need an internet connection. Neither requires authentication.
+
+### Local server (stdio)
+
+Add this to the MCP configuration for Claude Desktop or Cursor. It requires Node.js 18 or later. The client starts the local bridge, which forwards MCP messages to the hosted server.
+
+```json
+{
+  "mcpServers": {
+    "quorum-seal-group": {
+      "command": "npx",
+      "args": ["-y", "github:quorumsealgroup/qsg-verify-mcp"]
+    }
+  }
+}
+```
+
+If you have cloned this repository, you can set `"command": "node"` and `"args": ["/absolute/path/to/qsg-verify-mcp/bin/qsg-verify-mcp.mjs"]` instead, using your own absolute path.
+
+### Hosted remote server (Streamable HTTP)
+
+Endpoint: `https://mcp.qsgcyber.com/mcp`
+
+For Cursor or another client that supports remote MCP servers in `mcpServers`:
+
+```json
+{
+  "mcpServers": {
+    "quorum-seal-group": {
+      "url": "https://mcp.qsgcyber.com/mcp"
+    }
+  }
+}
+```
+
+In Claude Desktop, use the local server setup above, or add the endpoint as a custom connector. After connecting, the client can discover the tools with `tools/list`.
+
+### Available MCP tools
+
+- `qsg_list_catalog`: Browse the QSG product catalog.
+- `qsg_get_sku`: Get details for one product SKU.
+- `qsg_verify_release_digest`: Check a QSG release file's SHA-256 hash.
+- `qsg_check_federal_eligibility`: Check products against federal micro-purchase criteria.
+- `qsg_recommend_architecture`: Recommend QSG security products.
+- `qsg_get_trust_endpoints`: Get QSG verification links and signing keys.
+- `qsg_get_release_attestation`: Get QSG release verification details.
+- `qsg_evaluate_compliance_fit`: Evaluate product fit for buying and compliance needs.
+- `qsg_get_xrpl_anchors`: Get public timestamp records.
+- `qsg_verify_artifact`: Check through the online QSG Weigh Station whether a software file matches its published source.
+- `qsg_create_xrp_quote`: Create a 15-minute XRP payment quote without making a payment.
+- `qsg_verify_xrp_settlement`: Check an existing payment for a previously created quote.
+
+See [Tools (12)](#tools-12) for inputs and details.
+
 **Signed offline. Proven on-chain.**
 
 Stateless, zero-authentication **Model Context Protocol (MCP)** server and thin Node.js stdio bridge for **Quorum Seal Group (QSG)**, a cybersecurity and air-gap custody COTS vendor. Current version: **2.3.2**.
