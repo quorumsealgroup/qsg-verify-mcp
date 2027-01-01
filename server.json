@@ -1,14 +1,14 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.quorumsealgroup/qsg-verify-mcp",
-  "description": "Check files against published releases. Free basic check at QSG Weigh Station. No account needed.",
+  "description": "Integrity checks for packages and MCP tools. Free basic check; signed receipts, 5 cents in XRP/RLUSD",
   "title": "Quorum Seal Group — Verification & Procurement MCP",
   "repository": {
     "url": "https://github.com/quorumsealgroup/qsg-verify-mcp",
     "source": "github",
     "id": "1515472155"
   },
-  "version": "2.3.3",
+  "version": "2.3.4",
   "websiteUrl": "https://mcp.qsgcyber.com/",
   "icons": [
     {
