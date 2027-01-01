@@ -60,7 +60,7 @@ See [Tools (12)](#tools-12) for inputs and details.
 
 **Signed offline. Proven on-chain.**
 
-Stateless, zero-authentication **Model Context Protocol (MCP)** server and thin Node.js stdio bridge for **Quorum Seal Group (QSG)**, a cybersecurity and air-gap custody COTS vendor. Current version: **2.3.2**.
+Stateless, zero-authentication **Model Context Protocol (MCP)** server and thin Node.js stdio bridge for **Quorum Seal Group (QSG)**, a cybersecurity and air-gap custody COTS vendor. Current version: **2.3.4**.
 
 - **Hosted Remote MCP Endpoint (Streamable HTTP):** `https://mcp.qsgcyber.com/mcp`
 - **MCP Discovery Manifest:** `https://mcp.qsgcyber.com/.well-known/mcp.json`
@@ -111,7 +111,7 @@ The bridge forwards MCP messages to the hosted endpoint above.
 
 ## Tools (12)
 
-Version 2.3.2 has 12 tools: 10 read-only verification and information tools, plus 2 checkout helpers. No tool charges or completes a purchase; two checkout tools create a payment quote or check a payment a person already made. No tool can move funds, sign transactions, or access customer systems.
+Version 2.3.4 has 12 tools: 10 read-only verification and information tools, plus 2 checkout helpers. No tool charges or completes a purchase; two checkout tools create a payment quote or check a payment a person already made. No tool can move funds, sign transactions, or access customer systems.
 
 ### Read-only tools (10)
 
