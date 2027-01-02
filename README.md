@@ -2,6 +2,8 @@
 
 qsg-verify-mcp is a Model Context Protocol (MCP) server that lets AI agents browse the Quorum Seal Group (QSG) product catalog, check files and releases against published records, and prepare purchase quotes.
 
+QSG software releases (v1.1.0) are hybrid-signed with Ed25519 + ML-DSA-65, and both must verify. Check one yourself in about a minute: [https://quorumsealgroup.com/v1.1.0/](https://quorumsealgroup.com/v1.1.0/)
+
 ## Use it from an MCP client
 
 Both options connect to the same online server and need an internet connection. Neither requires authentication.
